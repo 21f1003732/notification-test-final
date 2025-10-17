@@ -1,0 +1,1 @@
+// Optional JavaScript - functionality is in index.html for simplicity
